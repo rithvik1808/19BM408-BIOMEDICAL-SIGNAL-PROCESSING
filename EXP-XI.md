@@ -27,8 +27,10 @@ Spectral analysis helps in identifying EEG rhythms such as alpha and beta waves,
 6) Identify dominant frequency components.
 
 # MATLAB CODE :
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-21 at 12 03 32 PM" src="https://github.com/user-attachments/assets/84c8b85e-9dd6-4ba9-98e7-249665581ece" />
 
 # OUTPUT GRAPH :
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-21 at 12 03 32 PM (1)" src="https://github.com/user-attachments/assets/cb3e43ff-942e-48d4-863f-0cae9c8d8a0b" />
 
 # RESULT :
 The EEG signal spectrum was successfully obtained using FFT and frequency components were analyzed.
